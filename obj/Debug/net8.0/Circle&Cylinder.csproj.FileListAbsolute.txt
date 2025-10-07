@@ -1,0 +1,14 @@
+D:\Test\Circle&Cylinder\Circle&Cylinder\bin\Debug\net8.0\Circle&Cylinder.exe
+D:\Test\Circle&Cylinder\Circle&Cylinder\bin\Debug\net8.0\Circle&Cylinder.deps.json
+D:\Test\Circle&Cylinder\Circle&Cylinder\bin\Debug\net8.0\Circle&Cylinder.runtimeconfig.json
+D:\Test\Circle&Cylinder\Circle&Cylinder\bin\Debug\net8.0\Circle&Cylinder.dll
+D:\Test\Circle&Cylinder\Circle&Cylinder\bin\Debug\net8.0\Circle&Cylinder.pdb
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.AssemblyInfoInputs.cache
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.AssemblyInfo.cs
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.csproj.CoreCompileInputs.cache
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.dll
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\refint\Circle&Cylinder.dll
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.pdb
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\Circle&Cylinder.genruntimeconfig.cache
+D:\Test\Circle&Cylinder\Circle&Cylinder\obj\Debug\net8.0\ref\Circle&Cylinder.dll
